@@ -1,3 +1,5 @@
+_Thank you to @AstroSign-Dev for providing these instructions._
+
 # Prerequisites
 
 As builtin PHP of macOS Big Sur is PHP version 7.3 and not direct upgradeable we will install Homebrew to update PHP to version 8. To install php and neccessary development tools on macOS big Sur and above, easiest is to install git, homebrew and xcode command line tools.
