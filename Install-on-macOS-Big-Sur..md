@@ -49,7 +49,7 @@ Follow the steps to build the latest version of this extension.
 ```zsh
 cd ~ ; mkdir swephp; cd swephp;
 
-git clone -b 4.0.2 https://github.com/cyjoelchen/php-sweph.git
+git clone -b 4.0.3 https://github.com/cyjoelchen/php-sweph.git
 cd php-sweph
 phpize
 ./configure
